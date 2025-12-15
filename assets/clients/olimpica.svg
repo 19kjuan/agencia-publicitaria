@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 120">
+  <rect width="240" height="120" rx="22" fill="#0046ad" />
+  <rect x="8" y="36" width="224" height="48" rx="12" fill="#ffffff" />
+  <text x="50%" y="60%" dominant-baseline="middle" text-anchor="middle" font-family="'Barlow Condensed', sans-serif" font-weight="700" font-size="48" fill="#e50914">
+    OLÍMPICA
+  </text>
+</svg>

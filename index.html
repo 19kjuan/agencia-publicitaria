@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Comercializadora Pasarella - COPA</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600&family=Sora:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="inner">
+        <div class="brand">
+          <a href="#inicio" class="brand-logo">
+            <img src="./assets/logo.jpg" alt="Logo COPA Comercializadora Pasarella" />
+          </a>
+          <div class="brand-copy">
+            <span class="eyebrow">Comercializadora Pasarella S.A.S.</span>
+          </div>
+        </div>
+        <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav">
+          <span></span><span></span><span></span>
+        </button>
+        <nav id="primary-nav" class="main-nav">
+          <a href="#inicio">Inicio</a>
+          <a href="#clientes">Nuestros Clientes</a>
+          <a href="#servicios">Servicios publicitarios</a>
+          <a href="#tienda">Tienda</a>
+          <a href="#redes">Redes</a>
+          <a href="#contacto">Contáctenos</a>
+        </nav>
+        <a class="primary-btn" href="#contacto">Agenda una llamada</a>
+      </div>
+    </header>
+
+    <main>
+      <section id="galeria" class="gallery">
+        <div class="inner">
+          <div class="section-title">
+            <p class="eyebrow">Casos recientes</p>
+            <h2>Montajes y vallas en operación</h2>
+            <p>Selecciona las imágenes para conocer la calidad de nuestras estructuras en sitio.</p>
+          </div>
+          <div class="carousel" data-carousel>
+            <button class="carousel__control prev" data-carousel-prev aria-label="Imagen anterior">
+              ◂
+            </button>
+            <div class="carousel__viewport">
+              <div class="carousel__track">
+                <figure class="carousel__slide is-active">
+                  <img
+                    src="./assets/a5675b_3a8f5b44b052493dadfc6753ab419630_mv2.jpg"
+                    alt="Valla publicitaria instalada en esquina de Valledupar"
+                  />
+                  <figcaption>Esquinas estratégicas · Valledupar</figcaption>
+                </figure>
+                <figure class="carousel__slide">
+                  <img
+                    src="./assets/a5675b_80af8999a37c40fa9df53ef38e6c8eae_mv2.jpg"
+                    alt="Valla tubular aérea Makro"
+                  />
+                  <figcaption>Vallas aéreas tubulares · Makro</figcaption>
+                </figure>
+                <figure class="carousel__slide">
+                  <img
+                    src="./assets/a5675b_28424a3f9dcd44b9bab4f41b3596cb5d~mv2.avif"
+                    alt="Estructura tubular iluminada en vía principal"
+                  />
+                  <figcaption>Estructuras tubulares iluminadas</figcaption>
+                </figure>
+                <figure class="carousel__slide">
+                  <img
+                    src="./assets/a5675b_7d9418e3bfc24f4cbb90811672177d2e~mv2.avif"
+                    alt="Equipo realizando montaje de cerramiento publicitario"
+                  />
+                  <figcaption>Montaje certificado en altura</figcaption>
+                </figure>
+                <figure class="carousel__slide">
+                  <img
+                    src="./assets/a5675b_c2efa488988f461ca14fa287f72bf9a7~mv2.avif"
+                    alt="Branding exterior para tienda de retail"
+                  />
+                  <figcaption>Branding de locales comerciales</figcaption>
+                </figure>
+                <figure class="carousel__slide">
+                  <img
+                    src="./assets/a5675b_f1bff374a07f488ab6a40ee09baccfd6~mv2.avif"
+                    alt="Gigantografía instalada en centro comercial"
+                  />
+                  <figcaption>Gigantografías de gran formato</figcaption>
+                </figure>
+                <figure class="carousel__slide">
+                  <img
+                    src="./assets/a5675b_fe1c94ff0a7748818ae79de3d8ce9b55~mv2.avif"
+                    alt="Publiposte iluminado durante la noche"
+                  />
+                  <figcaption>Publipostes y señalética urbana</figcaption>
+                </figure>
+              </div>
+            </div>
+            <button class="carousel__control next" data-carousel-next aria-label="Imagen siguiente">
+              ▸
+            </button>
+            <div class="carousel__dots" role="tablist">
+              <button class="is-active" data-carousel-dot aria-label="Imagen 1"></button>
+              <button data-carousel-dot aria-label="Imagen 2"></button>
+              <button data-carousel-dot aria-label="Imagen 3"></button>
+              <button data-carousel-dot aria-label="Imagen 4"></button>
+              <button data-carousel-dot aria-label="Imagen 5"></button>
+              <button data-carousel-dot aria-label="Imagen 6"></button>
+              <button data-carousel-dot aria-label="Imagen 7"></button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="inicio" class="hero">
+        <div class="inner">
+          <div class="hero__content">
+            <p class="eyebrow">Valledupar · Colombia</p>
+            <h1>Expertos en vallas y medios publicitarios que impactan.</h1>
+            <p>
+              Comercializadora Pasarella (COPA) lidera la comercialización de espacios
+              publicitarios en la Costa Atlántica. Diseñamos, fabricamos e instalamos cada
+              pieza con precisión arquitectónica y soporte integral.
+            </p>
+            <div class="hero__actions">
+              <a class="primary-btn" href="#servicios">Explorar servicios</a>
+              <button class="ghost-btn" data-scroll="#contacto">Habla con un asesor</button>
+            </div>
+            <dl class="hero__stats">
+              <div>
+                <dt>+18 años</dt>
+                <dd>de experiencia</dd>
+              </div>
+              <div>
+                <dt>230+</dt>
+                <dd>vallas activas</dd>
+              </div>
+              <div>
+                <dt>100%</dt>
+                <dd>montajes certificados</dd>
+              </div>
+            </dl>
+          </div>
+          <div class="hero__visual">
+            <div class="badge">COPA</div>
+            <div class="hero__card">
+              <h3>Disponibilidad inmediata</h3>
+              <p>Consulta nuestro inventario de vallas y estructuras listo para instalar.</p>
+              <ul>
+                <li>Formatos espectaculares y perimetrales</li>
+                <li>Branding vehicular y móvil</li>
+                <li>Gigantografías de alto impacto</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="hero__glow" aria-hidden="true"></div>
+      </section>
+
+      <section id="clientes" class="clients">
+        <div class="inner">
+          <div class="section-title">
+            <p class="eyebrow">Nuestros Clientes</p>
+            <h2>Marcas que elevan su visibilidad con COPA</h2>
+            <p>Retail, entretenimiento y plataformas globales confían en nuestros circuitos publicitarios.</p>
+          </div>
+          <div class="clients__logos">
+            <div class="clients__logo-card">
+              <img src="./assets/logo%20netflix.webp" alt="Netflix" />
+            </div>
+            <div class="clients__logo-card">
+              <img src="./assets/el%20corral%20logo.webp" alt="El Corral" />
+            </div>
+            <div class="clients__logo-card">
+              <img src="./assets/exito%20logo.webp" alt="Éxito" />
+            </div>
+            <div class="clients__logo-card">
+              <img src="./assets/Jumbo%20logo.webp" alt="Jumbo" />
+            </div>
+            <div class="clients__logo-card">
+              <img src="./assets/Easy%20logo.webp" alt="Easy" />
+            </div>
+            <div class="clients__logo-card">
+              <img src="./assets/makro%20logo.webp" alt="Makro" />
+            </div>
+            <div class="clients__logo-card">
+              <img src="./assets/Olimpica%20logo.webp" alt="Olímpica" />
+            </div>
+            <div class="clients__logo-card">
+              <img src="./assets/tiendas%20aras%20logo.webp" alt="Tiendas ARA" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="trust" aria-labelledby="presencia-title">
+        <div class="inner presence">
+          <div class="presence__text">
+            <p class="eyebrow">Cobertura Nacional</p>
+            <h2 id="presencia-title">Presencia en Colombia</h2>
+            <p>
+              Operamos en los principales corredores publicitarios del país. Identifica nuestra
+              operación en el mapa y solicita disponibilidad de espacios en tu ciudad.
+            </p>
+            <ul class="presence__cities">
+              <li data-city="valledupar">Valledupar</li>
+              <li data-city="barranquilla">Barranquilla</li>
+              <li data-city="cartagena">Cartagena</li>
+              <li data-city="bogota">Bogotá</li>
+              <li data-city="santamarta">Santa Marta</li>
+            </ul>
+          </div>
+          <div class="presence__map" role="img" aria-label="Mapa de Colombia con ciudades marcadas">
+            <svg viewBox="0 0 320 480" aria-hidden="true">
+              <defs>
+                <linearGradient id="mapGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="rgba(213,164,41,0.25)" />
+                  <stop offset="100%" stop-color="rgba(246,244,239,0.05)" />
+                </linearGradient>
+              </defs>
+              <path
+                d="M210 30l-24 6-28 34-8 40-32 28-12 32 6 30-18 32-2 46 24 34 10 52 46 10 38-32 12-38 14-16 34-12-6-32 10-18-10-20 8-28-8-38-30-34-6-40-20-22-10-34z"
+                fill="url(#mapGradient)"
+                stroke="rgba(246,244,239,0.4)"
+                stroke-width="4"
+                stroke-linejoin="round"
+              />
+            </svg>
+            <div class="city-pin" data-city="santamarta" style="--x: 62%; --y: 32%;">Santa Marta</div>
+            <div class="city-pin" data-city="barranquilla" style="--x: 56%; --y: 28%;">Barranquilla</div>
+            <div class="city-pin" data-city="cartagena" style="--x: 44%; --y: 36%;">Cartagena</div>
+            <div class="city-pin" data-city="valledupar" style="--x: 70%; --y: 26%;">Valledupar</div>
+            <div class="city-pin" data-city="bogota" style="--x: 48%; --y: 62%;">Bogotá</div>
+          </div>
+        </div>
+      </section>
+
+      <section id="servicios" class="services">
+        <div class="inner">
+          <div class="section-title">
+            <p class="eyebrow">Servicios publicitarios</p>
+            <h2>Portafolio integral de vallas y producción a gran formato</h2>
+            <p>
+              Desde el análisis del punto estratégico hasta la instalación final, manejamos todo
+              el ciclo con personal certificado en trabajo seguro en alturas.
+            </p>
+          </div>
+          <div class="services__grid">
+            <article>
+              <h3>Alquiler de vallas</h3>
+              <p>Estructuras premium con mantenimiento incluido y reportes de visibilidad.</p>
+              <ul>
+                <li>Espectaculares tradicionales</li>
+                <li>Vallas perimetrales deportivas</li>
+                <li>Pasavías, mupis, mogadores</li>
+              </ul>
+            </article>
+            <article>
+              <h3>Fabricación y montaje</h3>
+              <p>
+                Ingeniería estructural, cálculo de cargas, soldadura certificada y acabados
+                anti corrosión para cada pieza.
+              </p>
+              <ul>
+                <li>Estructuras tubulares y bastidores</li>
+                <li>Cerramientos arquitectónicos</li>
+                <li>Iluminación LED y energía</li>
+              </ul>
+            </article>
+            <article>
+              <h3>Impresión & acabado</h3>
+              <p>
+                Gran formato HD, vinilos fundidos, textiles y materiales especiales listos para
+                exterior.
+              </p>
+              <ul>
+                <li>Vinilos adhesivos e instalaciones</li>
+                <li>Gigantografías resistentes UV</li>
+                <li>Papelería corporativa y POP</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="medios" class="media">
+        <div class="inner">
+          <div class="section-title">
+            <p class="eyebrow">Medios móviles y especiales</p>
+            <h2>Medios de publicidad exterior visual</h2>
+          </div>
+          <div class="media__grid">
+            <article>
+              <h3>Flota móvil</h3>
+              <p>Publibuses, publitaxis, carrovallas con perifoneo, motovallas y bicivallas.</p>
+            </article>
+            <article>
+              <h3>Elementos urbanos</h3>
+              <p>Publipostes, rompetráficos, pantallas LED y bastidores para eventos.</p>
+            </article>
+            <article>
+              <h3>Branding corporativo</h3>
+              <p>
+                Avisos en acrílico iluminados, banderas, astas y ambientación interior para
+                centros comerciales.
+              </p>
+            </article>
+          </div>
+          <a class="ghost-btn" href="#contacto">Solicitar catálogo detallado</a>
+        </div>
+      </section>
+
+      <section id="soluciones" class="solutions">
+        <div class="inner">
+          <div class="section-title">
+            <p class="eyebrow">Soluciones empresariales</p>
+            <h2>Diseño, arquitectura y marketing publicitario</h2>
+          </div>
+          <div class="solutions__grid">
+            <article>
+              <h3>Diagramación & renders</h3>
+              <p>Planos arquitectónicos, renders fotorrealistas y maquetas físicas.</p>
+            </article>
+            <article>
+              <h3>Diseño interior</h3>
+              <p>Ambientación de salas de venta y showrooms con experiencia de marca.</p>
+            </article>
+            <article>
+              <h3>Stand & eventos</h3>
+              <p>Diseño y fabricación de stands, cerramientos y backing para ferias.</p>
+            </article>
+            <article>
+              <h3>Marketing estratégico</h3>
+              <p>Planeación y ejecución de campañas publicitarias multiformato.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="redes" class="social">
+        <div class="inner social__wrap">
+          <div class="social__intro">
+            <p class="eyebrow">Redes & comunidad</p>
+            <h2>@comercializadorapasarellasas</h2>
+            <p>
+              Historias diarias con montajes, renders y campañas activas en todo el país. Sigue nuestra
+              cuenta para descubrir las activaciones que están en tendencia.
+            </p>
+            <dl class="social__stats">
+              <div>
+                <dt>18.2K</dt>
+                <dd>Seguidores</dd>
+              </div>
+              <div>
+                <dt>1,250+</dt>
+                <dd>Publicaciones</dd>
+              </div>
+              <div>
+                <dt>120</dt>
+                <dd>Campañas activas</dd>
+              </div>
+            </dl>
+            <div class="social__actions">
+              <a class="primary-btn" href="https://www.instagram.com/comercializadorapasarellasas/" target="_blank" rel="noreferrer">
+                Seguir en Instagram
+              </a>
+              <a class="ghost-btn" href="https://www.facebook.com/comercializadorapasarella" target="_blank" rel="noreferrer">
+                Ver Facebook
+              </a>
+            </div>
+            <ul class="social__stories">
+              <li>Montajes</li>
+              <li>Gigantografías</li>
+              <li>Eventos</li>
+              <li>Branding</li>
+            </ul>
+          </div>
+          <div class="social__feed" aria-label="Galería de Instagram">
+            <article class="social-post">
+              <img src="./assets/a5675b_3a8f5b44b052493dadfc6753ab419630_mv2.jpg" alt="Valla en esquina comercial" />
+              <div class="social-post__overlay">
+                <span>276 ❤️</span>
+                <p>Campaña urbana Valledupar</p>
+              </div>
+            </article>
+            <article class="social-post">
+              <img src="./assets/a5675b_80af8999a37c40fa9df53ef38e6c8eae_mv2.jpg" alt="Valla aérea Makro" />
+              <div class="social-post__overlay">
+                <span>412 ❤️</span>
+                <p>Vallas aéreas tubulares</p>
+              </div>
+            </article>
+            <article class="social-post">
+              <img src="./assets/a5675b_fe1c94ff0a7748818ae79de3d8ce9b55~mv2.avif" alt="Publiposte nocturno" />
+              <div class="social-post__overlay">
+                <span>188 ❤️</span>
+                <p>Publipostes iluminados</p>
+              </div>
+            </article>
+            <article class="social-post">
+              <img src="./assets/a5675b_28424a3f9dcd44b9bab4f41b3596cb5d~mv2.avif" alt="Estructura tubular iluminada" />
+              <div class="social-post__overlay">
+                <span>325 ❤️</span>
+                <p>Branding nocturno</p>
+              </div>
+            </article>
+            <article class="social-post">
+              <img src="./assets/a5675b_7d9418e3bfc24f4cbb90811672177d2e~mv2.avif" alt="Equipo instalando cerramiento" />
+              <div class="social-post__overlay">
+                <span>240 ❤️</span>
+                <p>Trabajo seguro en altura</p>
+              </div>
+            </article>
+            <article class="social-post">
+              <img src="./assets/a5675b_f1bff374a07f488ab6a40ee09baccfd6~mv2.avif" alt="Gigantografía en centro comercial" />
+              <div class="social-post__overlay">
+                <span>301 ❤️</span>
+                <p>Gigantografías retail</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="cta">
+        <div class="inner">
+          <div>
+            <p class="eyebrow">Soporte inmediato</p>
+            <h2>¿Necesitas disponibilidad de vallas hoy?</h2>
+            <p>Enviamos dossier con ubicaciones, medidas y fotografías en menos de 24 horas.</p>
+          </div>
+          <a class="primary-btn" href="mailto:gerencia@comercializadorapasarella.co">
+            Escribe a gerencia@comercializadorapasarella.co
+          </a>
+        </div>
+      </section>
+
+      <section id="contacto" class="contact">
+        <div class="inner contact__wrap">
+          <div class="contact__highlight">
+            <p class="eyebrow">Contáctanos</p>
+            <h2>Hablemos sobre tu próxima campaña</h2>
+            <p>
+              Escríbenos por WhatsApp para recibir atención inmediata, disponibilidad de vallas y
+              propuestas creativas personalizadas.
+            </p>
+            <ul class="contact__list">
+              <li>
+                <span>Línea fija</span>
+                <strong>035 580 7494</strong>
+              </li>
+              <li>
+                <span>Celulares</span>
+                <strong>300 388 9371 · 316 313 6548 · 317 517 4124</strong>
+              </li>
+              <li>
+                <span>Correo</span>
+                <a href="mailto:gerencia@comercializadorapasarella.co">gerencia@comercializadorapasarella.co</a>
+              </li>
+              <li>
+                <span>Ubicación</span>
+                <strong>Valledupar - Cesar, Colombia</strong>
+              </li>
+            </ul>
+            <div class="contact__actions">
+              <a class="primary-btn" href="https://wa.me/573003889371" target="_blank" rel="noreferrer">
+                Escribir por WhatsApp
+              </a>
+              <a class="ghost-btn" target="_blank" rel="noreferrer" href="https://maps.app.goo.gl/C8oDWbBuYh4hAZKX8">
+                Ver mapa
+              </a>
+            </div>
+          </div>
+          <form class="contact__form" name="contact-form">
+            <label>
+              Nombre completo
+              <input type="text" name="name" placeholder="Tu nombre" required />
+            </label>
+            <label>
+              Correo electrónico
+              <input type="email" name="email" placeholder="nombre@empresa.com" required />
+            </label>
+            <label>
+              Mensaje
+              <textarea name="message" rows="4" placeholder="Cuéntanos sobre tu proyecto" required></textarea>
+            </label>
+            <button type="submit" class="primary-btn">Enviar mensaje</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="inner">
+        <p>© Derechos Reservados 2025 · Comercializadora Pasarella S.A.S.</p>
+        <div class="footer__links">
+          <a href="#inicio">Inicio</a>
+          <a href="#servicios">Servicios</a>
+          <a href="#contacto">Contacto</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="./main.js"></script>
+  </body>
+</html>
